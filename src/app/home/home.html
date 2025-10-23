@@ -1,2 +1,9 @@
 <p>home works!</p>
 <h1>Just A text</h1>
+<h1>binding value {{ name }}</h1>
+<input type="text" value="text" [placeholder]="name" />
+<br />
+<button (click)="name = 'You clicked me!'">Click me</button>
+<br />
+<input type="text" [title]="name" [placeholder]="'String + :  name'" />
+<input type="text" [title]="name" placeholder="String + :  {{ name }}" />
